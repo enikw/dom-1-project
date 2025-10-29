@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+button {
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+.like-btn {
+  color: gray;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.like-btn.liked {
+  color: red;
+}
